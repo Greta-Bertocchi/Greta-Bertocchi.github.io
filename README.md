@@ -37,8 +37,13 @@ When I am not studying or working, you can usually find me:
 
 ### Get to know my work and learning
 
-- [Our class repo](github.com/ale66/learn-web)
-- [Class playground](github.com/ale66/learn-web-playground-2026-2027)
-- [A MA Comm refactoring project](github.com/ale66/learn-web-playground-2026-2027/Greta-Bertocchi)
+- [Our class repo](https://github.com/ale66/learn-web) — Main course repository with materials and guidelines for the Web Communication module.
+- [Class playground](https://github.com/ale66/learn-web-playground-2026-27) — Shared repository for exercises and collaborative class work.
+- [A MA Comm refactoring project](https://github.com/ale66/learn-web-playground-2026-27/essays/Greta-Bertocchi) — My refactoring work and essay folder in the class playground.
+
+### Where we study and learn: Conservatorio campus
+<div align="center">
+<img src="./imgs/conservatorio.jpg" width="10%">
+</div>
 
 P.S: I am also currently learning Russian!
