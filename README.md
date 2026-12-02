@@ -43,7 +43,7 @@ When I am not studying or working, you can usually find me:
 
 ### Where we study and learn: Conservatorio campus
 <div align="center">
-<img src="./imgs/conservatorio.jpg" width="10%">
+<img src="./imgs/conservatorio.jpg" width="30%">
 </div>
 
 P.S: I am also currently learning Russian!
