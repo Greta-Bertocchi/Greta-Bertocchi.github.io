@@ -1,13 +1,14 @@
 ---
 title: "My personal page"
-subtitle: "my presentation"
+subtitle: "Presenting myself"
 author: "Greta Bertocchi"
 format:
   revealjs:
-    theme: dracula
+    theme: dark
     slide-number: true
     transition: slide
 ---
+
 
 # Greta-Bertocchi.github.io
 
@@ -17,8 +18,7 @@ format:
 
 Welcome to my personal page. I am a Master's student, a retail professional, and a creative storyteller based near Milan, Italy.
 
-<img src="./imgs/myself.jpg">
-   
+<img src="./imgs/myself.jpg" alt="Greta" align="right" width="220" hspace="16" vspace="4">
 
 ## 🎓 Academic Background
 I am currently pursuing a Master’s degree in **Public and Corporate Communication** at the **University of Milan** . 
