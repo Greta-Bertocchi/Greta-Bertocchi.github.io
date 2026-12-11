@@ -34,7 +34,6 @@ body {
     color: #362E28;
     background-color: #F7F2EA;
     line-height: 1.65;
-    overflow-x: hidden;
 }
 
 /* Header */
@@ -57,7 +56,6 @@ body {
 }
 
 .header-info {
-    flex: 1;
     text-align: right;
 }
 
@@ -104,7 +102,6 @@ body {
     display: inline-flex;
     align-items: center;
     padding: 0.35rem 0.85rem;
-    border-radius: 999px;
     background-color: #FBF8F3;
     border: 1px solid #76b487;
     font-family: 'Special Elite', monospace;
@@ -130,16 +127,11 @@ body {
     flex: 1;
     padding: 1.5rem;
     background-color: rgb(210, 237, 222);
-    border-radius: 12px;
     border: 1px solid #76b487;
 }
 
 .section {
     margin-bottom: 1.25rem;
-}
-
-.section:last-child {
-    margin-bottom: 0;
 }
 
 .section-divider {
@@ -163,10 +155,6 @@ body {
     margin-bottom: 0.75rem;
     font-size: 1.02rem;
     color: #3D342D;
-}
-
-.section p:last-child {
-    margin-bottom: 0;
 }
 
 a {
@@ -225,7 +213,6 @@ a:hover {
     background-color: rgb(210, 237, 222);
     text-decoration: none;
     color: #2E2620;
-    transition: all 0.2s ease;
 }
 
 .project-card h4 {
@@ -284,7 +271,6 @@ a:hover {
 .campus-pic {
     width: 100%;
     height: auto;
-    border-radius: 10px;
     border: 1px solid #76b487;
     display: block;
 }
@@ -303,7 +289,6 @@ a:hover {
     padding: 1.5rem 1.65rem;
     background-color: rgb(210, 237, 222);
     border: 1px solid #76b487;
-    border-radius: 12px;
 }
 
 .links-grid {
