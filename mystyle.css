@@ -37,7 +37,6 @@ body {
         linear-gradient(rgba(245, 241, 237, 0.35), rgba(245, 241, 237, 0.35)),
         url('imgs/wallpaper.png');
     background-size: cover;
-    background-position: center;
     background-repeat: no-repeat;
     line-height: 1.65;
 }
