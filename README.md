@@ -1,39 +1,37 @@
-# Greta-Bertocchi.github.io
-
 ### Welcome to my page
 
 # Hi, I'm Greta! 👋
 
-Welcome to my personal page. I am a Master's student, a retail professional, and a creative storyteller based near Milan, Italy.
+Welcome to my personal page. I am a Junior Brand Strategist & Communication profile, a luxury retail Client Advisor, and a Master's student in Public and Corporate Communication near Milan.
 
-<img src="./imgs/myself.jpg" alt="Greta" align="right" width="100">
+<img src="./imgs/myself.jpg" alt="Greta" align="right" width="80%">
 
-## 🎓 Academic Background
-I am currently pursuing a Master’s degree in **Public and Corporate Communication** at the **University of Milan** . 
+## 🎯 Profile & Goals
+Specialized in **Brand Storytelling** with experience across **Brunello Cucinelli** and **Gucci**, focused on translating brand identity and heritage into memorable guest experiences. Aspiring to roles in **PR, Press Office, Brand Experience, and Events** within the **Luxury & Heritage** sector.
 
+## 🎓 Education & Certifications
+- **Master's Degree in Public and Corporate Communication** — University of Milan
+- **Bachelor's Degree in Humanities for Communication** — University of Milan (2022–2026) · Thesis: *"La semiologia del lusso: il caso Brunello Cucinelli"* (**109/110**)
+- **Inside LVMH Certificate**
+- **Liceo Classico**
 
-I chose this path because I am deeply fascinated by how brands build meaningful relationships with people—not just through products, but through culture, values, and authentic narratives. My academic focus combines strategic communication, consumer culture, and digital media.
+## 💼 Experience & Projects
+- **Client Advisor & Brand Ambassador — Brunello Cucinelli** (2024–Present): Sharing the Maison's philosophy and heritage, nurturing an international HNWI client portfolio, and aligning brand vision with guest experience.
+- **Client Advisor & Event Support — Gucci** (2023–2024): Intercultural luxury client experience, operational event support and guest welcome for exclusive events and collection launches (including the Kids segment), and in-store visual storytelling.
+- **Social Media & Content Curation**: Digital storytelling and social media management for a local and independent business:
+  - **FiorEmma website** ([Live site](https://greta-bertocchi.github.io/fioremma/)): Web Communication exam project and ongoing social media & content curation for a floral boutique.
 
-
-## 💼 Work & Experience
-Alongside my studies, I work as a [Client Advisor](https://shop.brunellocucinelli.com/it-it/) here, in the luxury retail sector in Milan. Working directly with an international clientele every day is stimulating and has taught me in-depth notions.
-
-
-I also manage (through volunteering) social media content and digital storytelling for a friend business, helping her translate their craftsmanship and identity into an engaging online presence.
-
-
-## 🚀 Future Goals
-In the future, I aim to bridge my frontline customer experience with my academic background by stepping into **corporate communication, brand experience, or guest relations** roles. My goal is to design coherent, emotionally resonant brand journeys both online and offline.
-
+## 🛠️ Skills & Languages
+- **Communication & PR:** Brand Storytelling, Heritage narrative, Event Management, Media Relations, Luxury Guest Experience (HNWI)
+- **Digital & Tools:** Google Analytics, Meta Digital Marketing, Social Media positioning, Luxury CRM, Canva, Microsoft Office (Advanced), HTML, CSS, JS, Bootstrap, Markdown
+- **Languages:** Italian (Native) · English (C1) · Spanish (B2) · Russian (A2)
 
 ## ✨ Beyond Work & University
-
 When I am not studying or working, you can usually find me:
-
-- 🐾 **Spending time with animals:** I am a huge animal lover and genuinely believe they bring warmth and perspective to everyday life.
-- 🎵 **Listening to music:** Music is my constant companion while I am commuting to Milan, studying, or unwinding after a busy shift.
-- 🌍 **Exploring & learning:** I love traveling, discovering new places, and challenging myself with new skills (from web development basics to studying foreign languages).
-- My most recent trip? [HERE!](https://www.visitczechia.com/it-it/things-to-do/places/landmarks/cities/a-prague-beauty)
+- 🐾 **Spending time with animals:** A huge animal lover who values the warmth and perspective they bring to everyday life.
+- 🎵 **Listening to music:** My constant companion while commuting to Milan, studying, or unwinding after a shift.
+- 🌍 **Exploring & learning:** Traveling, discovering new places, and picking up new skills—from web basics to foreign languages.
+- **Most recent trip:** [Prague getaway](https://www.visitczechia.com/it-it/things-to-do/places/landmarks/cities/a-prague-beauty)
 
 ## Get to know my work and learning
 
@@ -47,4 +45,3 @@ When I am not studying or working, you can usually find me:
 <img src="./imgs/conservatorio.jpg" width="30%">
 </div>
 
-P.S: I am also currently learning Russian!
