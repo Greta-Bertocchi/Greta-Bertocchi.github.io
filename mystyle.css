@@ -32,15 +32,21 @@ body {
     font-family: 'Cormorant Garamond', Georgia, serif;
     font-size: 1.08rem;
     color: #362E28;
-    background-color: #F7F2EA;
+    background-color: #f5f1ed;
+    background-image:
+        linear-gradient(rgba(245, 241, 237, 0.35), rgba(245, 241, 237, 0.35)),
+        url('imgs/wallpaper.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
     line-height: 1.65;
 }
 
 /* Header */
 .header {
-    background-color: rgb(210, 237, 222);
+    background-color: rgb(192, 190, 169);
     padding: 2.2rem 1.5rem;
-    border-bottom: 1px solid #76b487;
+    border-bottom: 2px solid #64654d;
 }
 
 .header-container {
@@ -65,7 +71,8 @@ body {
     border-radius: 50%; /*circular image*/
     object-fit: cover; 
     display: block; 
-    border: 2px solid #76b487;
+    border: 2px solid #64654d;
+    box-shadow: 0 4px 14px rgba(54, 46, 40, 0.14);
 }
 
 .header h1 {
@@ -79,7 +86,7 @@ body {
 
 .bio {
     font-size: 1.1rem;
-    color: #463C34;
+    color: #3D342D;
     margin-bottom: 1rem;
 }
 
@@ -94,7 +101,7 @@ body {
 .lang-label {
     font-family: 'Special Elite', monospace;
     font-size: 0.8rem;
-    color: #4A3F36;
+    color: #64654d;
     margin-right: 0.25rem;
 }
 
@@ -103,10 +110,10 @@ body {
     align-items: center;
     padding: 0.35rem 0.85rem;
     background-color: #FBF8F3;
-    border: 1px solid #76b487;
+    border: 1px solid #64654d;
     font-family: 'Special Elite', monospace;
     font-size: 0.75rem;
-    color: #362E28;
+    color: #2E2620;
 }
 
 /* Main Content */
@@ -126,8 +133,9 @@ body {
 .column {
     flex: 1;
     padding: 1.5rem;
-    background-color: rgb(210, 237, 222);
-    border: 1px solid #76b487;
+    background-color: rgb(192, 190, 169);
+    border: 2px solid #64654d;
+    border-radius: 8px;
 }
 
 .section {
@@ -137,7 +145,7 @@ body {
 .section-divider {
     margin-top: 1.4rem;
     padding-top: 1.25rem;
-    border-top: 1px solid #76b487;
+    border-top: 1px solid #c18972;
 }
 
 .section h2,
@@ -154,13 +162,14 @@ body {
 .section p {
     margin-bottom: 0.75rem;
     font-size: 1.02rem;
-    color: #3D342D;
+    color: #362E28;
 }
 
 a {
-    color: #6B4F3A;
+    color: #9e6752;
     text-decoration: underline;
     text-underline-offset: 3px;
+    font-weight: 600;
     transition: color 0.2s ease;
 }
 
@@ -173,7 +182,7 @@ a:hover {
 .skill-group {
     margin-bottom: 1rem;
     padding-bottom: 0.85rem;
-    border-bottom: 1px solid #76b487;
+    border-bottom: 1px solid rgba(100, 101, 77, 0.45);
 }
 
 .entry:last-child,
@@ -199,20 +208,27 @@ a:hover {
     display: block;
     font-family: 'Special Elite', monospace;
     font-size: 0.74rem;
-    color: #6E5D4F;
+    color: #F5EFE6;
     margin-top: 0.2rem;
 }
 
 /* Project cards inside column 2 */
+.projects-title {
+    text-align: center;
+    font-style: italic;
+    color: #2E2620;
+}
+
 .project-card {
     display: block;
     padding: 1rem 1.15rem;
     margin: 2em 3em;
-    border: 1px solid #76b487;
+    border: 1.5px solid #c18972;
     border-radius: 10px;
-    background-color: rgb(210, 237, 222);
+    background-color: #F5EFE6;
     text-decoration: none;
     color: #2E2620;
+    transition: border-color 0.2s ease, background-color 0.2s ease, transform 0.2s ease;
 }
 
 .project-card h4 {
@@ -220,26 +236,44 @@ a:hover {
     font-size: 0.92rem;
     font-weight: normal;
     margin-bottom: 0.3rem;
-    color: #2E2620;
+    color: #9e6752;
 }
 
 .project-card p {
     margin: 0;
     font-size: 0.96rem;
-    color: #463C34;
+    color: #362E28;
 }
 
 .project-card:hover {
-    border-color: #264c26;
-    background-color: #F5EFE6;
+    border-color: #64654d;
+    background-color: #f2eadf;
+    transform: translateY(-2px);
+}
+
+/*Image styling in the third column*/
+.work-image {
+    margin: 1.1rem auto 0;
+    text-align: center;
+}
+
+.work-image img {
+    display: block;
+    width: 70%;
+    max-width: 14rem;
+    height: auto;
+    margin: 0 auto;
+    border: 2px solid #64654d;
+    border-radius: 6px;
+    box-shadow: 0 4px 12px rgba(54, 46, 40, 0.12);
 }
 
 /* Wide Box: Beyond Work & University */
 .wide-box {
     margin-top: 1.5rem;
     padding: 1.65rem;
-    background-color: rgb(210, 237, 222);
-    border: 1px solid #76b487;
+    background-color: rgb(192, 190, 169);
+    border: 2px solid #64654d;
     border-radius: 12px;
     display: flex;
     align-items: center;
@@ -253,6 +287,7 @@ a:hover {
 .wide-box__text p {
     font-size: 1.04rem;
     margin-bottom: 0.65rem;
+    color: #362E28;
 }
 
 .beyond-list {
@@ -271,8 +306,10 @@ a:hover {
 .campus-pic {
     width: 100%;
     height: auto;
-    border: 1px solid #76b487;
+    border: 1.5px solid #64654d;
+    border-radius: 4px;
     display: block;
+    box-shadow: 0 4px 14px rgba(54, 46, 40, 0.14);
 }
 
 .campus-caption {
@@ -280,15 +317,16 @@ a:hover {
     margin-top: 0.45rem;
     font-family: 'Special Elite', monospace;
     font-size: 0.72rem;
-    color: #6E5D4F;
+    color: #64654d;
 }
 
 /* Links Bar */
 .links-bar {
     margin-top: 1.5rem;
     padding: 1.5rem 1.65rem;
-    background-color: rgb(210, 237, 222);
-    border: 1px solid #76b487;
+    background-color: rgb(192, 190, 169);
+    border: 2px solid #64654d;
+    border-radius: 8px;
 }
 
 .links-grid {
@@ -304,7 +342,7 @@ a:hover {
     padding: 0.95rem 1.15rem;
     border-radius: 10px;
     background-color: #F3ECE1;
-    border: 1px solid #76b487;
+    border: 1.5px solid #c18972;
     text-decoration: none;
     color: #2E2620;
     transition: all 0.2s ease;
@@ -314,28 +352,28 @@ a:hover {
     font-family: 'Special Elite', monospace;
     font-size: 0.85rem;
     font-weight: normal;
-    color: #2E2620;
+    color: #9e6752;
 }
 
 .link-pill span {
     font-size: 0.95rem;
-    color: #574B41;
+    color: #362E28;
 }
 
 .link-pill:hover {
-    background-color: #EAE1D3;
-    border-color: #76b487;
+    background-color: #f2eadf;
+    border-color: #64654d;
 }
 
 /* Footer */
 .site-footer {
-    background-color: rgb(210, 237, 222);
+    background-color: rgb(192, 190, 169);
     text-align: center;
     padding: 1.75rem 5%;
     font-family: 'Special Elite', monospace;
     font-size: 0.8rem;
-    color: #362E28;
-    border-top: 1px solid #76b487;
+    color: #2E2620;
+    border-top: 2px solid #64654d;
 }
 
 /*MEDIA QUERIES*/
