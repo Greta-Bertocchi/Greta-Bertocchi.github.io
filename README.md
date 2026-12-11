@@ -4,7 +4,7 @@
 
 Welcome to my personal page. I am a Junior Brand Strategist & Communication profile, a luxury retail Client Advisor, and a Master's student in Public and Corporate Communication near Milan.
 
-<img src="./imgs/myself.jpg" alt="Greta" align="right" width="80%">
+<img src="./imgs/myself.jpeg" alt="Greta" align="right" width="80%">
 
 ## 🎯 Profile & Goals
 Specialized in **Brand Storytelling** with experience across **Brunello Cucinelli** and **Gucci**, focused on translating brand identity and heritage into memorable guest experiences. Aspiring to roles in **PR, Press Office, Brand Experience, and Events** within the **Luxury & Heritage** sector.
