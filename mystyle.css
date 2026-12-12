@@ -236,6 +236,7 @@ a:hover {
     font-weight: normal;
     margin-bottom: 0.3rem;
     color: #9e6752;
+    text-align: center;
 }
 
 .project-card p {
@@ -250,10 +251,17 @@ a:hover {
     transform: translateY(-2px);
 }
 
-/*Image styling in the third column*/
+/* Image styling in the third column */
 .work-image {
-    margin: 1.1rem auto 0;
+    margin: 1.15rem auto 0;
     text-align: center;
+}
+
+.work-image a {
+    display: inline-block;
+    text-decoration: none;
+    color: inherit;
+    cursor: pointer;
 }
 
 .work-image img {
@@ -265,6 +273,24 @@ a:hover {
     border: 2px solid #64654d;
     border-radius: 6px;
     box-shadow: 0 4px 12px rgba(54, 46, 40, 0.12);
+    transition: transform 0.3s ease-in-out;
+}
+
+.work-image a:hover img {
+    transform: scale(1.05);
+}
+
+.work-image__caption {
+    margin-top: 0.5rem;
+    text-align: center;
+    font-family: 'Special Elite', monospace;
+    font-size: 0.74rem;
+    color: #000000;
+}
+
+.work-image__title {
+    font-weight: 700;
+    font-style: italic;
 }
 
 /* Wide Box: Beyond Work & University */
@@ -277,6 +303,25 @@ a:hover {
     display: flex;
     align-items: center;
     gap: 2rem;
+}
+
+.visualIntro {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 0.85rem;
+    margin-bottom: 0.75rem;
+}
+
+.visualIntro h2 {
+    margin-bottom: 0;
+}
+
+.visualIntro__icon {
+    flex: 0 0 auto;
+    width: 2rem;
+    height: 2rem;
+    display: block;
 }
 
 .wide-box__text {
